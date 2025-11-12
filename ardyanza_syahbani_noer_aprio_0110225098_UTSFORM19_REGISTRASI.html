@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registrasi User</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .form-box {
+            border: 2px solid black;
+            display: inline-block;
+            padding: 20px 40px;
+            text-align: left;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-bottom: 8px;
+        }
+        input, select {
+            width: 180px;
+            padding: 4px;
+        }
+        .button {
+            text-align: right;
+            margin-top: 10px;
+        }
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h2>Registrasi User</h2>
+    <div class="form-box">
+        <form action="#" method="post">
+            <label>Nama Lengkap:</label>
+            <input type="text" name="nama"><br>
+            <label>Email:</label>
+            <input type="email" name="email"><br>
+            <label>Username:</label>
+            <input type="text" name="username"><br>
+            <label>Password:</label>
+            <input type="password" name="password"><br>
+            <label>Cek Password:</label>
+            <input type="password" name="cek_password"><br>
+            <label>Kategori:</label>
+            <select name="kategori">
+                <option value="Marbot">Marbot</option>
+                <option value="admin">Admin</option>
+                <option value="jamaah">Jamaah</option>
+                <option value="Ustadz">Ustadz</option>
+                <option value="Fakir Miskin">Fakir Miskin</option>
+                <option value="Yatim Piatu">Yatim Piatu</option>
+            </select><br>
+            <div class="button">
+                <input type="submit" value="Daftar">
+            </div>
+        </form>
+        <!-- Link balik ke halaman login -->
+        <p><a href="ardyanza_syahbani_noer_aprio_0110225098_UTSFORM19_LOGIN.html">Kembali ke Login</a></p>
+    </div>
+</body>
+</html>

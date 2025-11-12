@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Login Sistem Direktori Data Mesjid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .login-box {
+            border: 2px solid black;
+            display: inline-block;
+            padding: 20px 40px;
+            text-align: left;
+        }
+        label {
+            display: inline-block;
+            width: 100px;
+            margin-bottom: 8px;
+        }
+        input {
+            width: 180px;
+            padding: 4px;
+        }
+        .buttons {
+            text-align: right;
+            margin-top: 10px;
+        }
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h2>Login Sistem Direktori Data Mesjid</h2>
+    <div class="login-box">
+        <form id="loginForm">
+            <label>Username:</label>
+            <input type="text" id="username"><br>
+            <label>Password:</label>
+            <input type="password" id="password"><br>
+            <div class="buttons">
+                <input type="submit" value="Masuk"><br><br>
+                <a href="ardyanza_syahbani_noer_aprio_0110225098_UTSFORM19_REGISTRASI.html">Buat Akun</a>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            let data = localStorage.getItem(username);
+
+            if (!data) {
+                alert("Akun tidak ditemukan! Silakan registrasi dulu.");
+                return;
+            }
+
+            let user = JSON.parse(data);
+            if (user.password === password) {
+                alert("Login berhasil! Selamat datang, " + user.nama);
+            } else {
+                alert("Password salah!");
+            }
+        });
+    </script>
+</body>
+</html>
